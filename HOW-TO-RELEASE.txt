@@ -1,0 +1,6 @@
+New version / Naya version:
+1. PrimeUSBMaker.csproj -> <Version>1.0.1</Version>
+2. Installer\build-setup.cmd  (new Setup in Installer\Output)
+3. gh release create v1.0.1 <Setup renamed to PrimeUSBMaker-Setup.exe> --title "Prime USB Maker 1.0.1"
+4. Edit update.json here: version, notes, notesUr, sha256 of the new Setup -> commit + push.
+   Every open app then shows the orange "New version" bar.
