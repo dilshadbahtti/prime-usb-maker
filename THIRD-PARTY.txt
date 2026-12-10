@@ -1,0 +1,13 @@
+Prime USB Maker uses Ventoy to make the USB drive bootable.
+
+Ventoy 1.1.19 - Copyright (c) longpanda <admin@ventoy.net>
+License: GNU General Public License v3 (GPLv3)
+Website: https://www.ventoy.net
+Source code (this exact version): https://github.com/ventoy/Ventoy/tree/v1.1.19
+Release: https://github.com/ventoy/Ventoy/releases/tag/v1.1.19
+Full license text: licenses\GPL-3.0.txt
+
+The Ventoy files are shipped unchanged in the "tools\ventoy" folder.
+
+Snappy Driver Installer Origin (SDIO) - GPLv3 - https://www.glenn.delahoy.com/snappy-driver-installer-origin/
+Not bundled: Prime USB Maker downloads the official zip (or uses the one you pick) into the USB's "SDI" folder.
